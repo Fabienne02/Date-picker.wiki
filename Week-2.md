@@ -7,6 +7,10 @@ Tijdens deze test heb ik de datum picker getest samen met de tijd. Hieruit vroeg
 * Alleen de grote stationen 
 * Van groot naar klein of op laats bezocht
 
+## Reflectie
+
+## Plannen
+
 ## Ontwerp 2
 
 ![](https://github.com/Fabienne02/Date-picker/blob/main/assets/week2.jpg)
