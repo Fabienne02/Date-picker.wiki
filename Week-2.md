@@ -9,7 +9,14 @@ Tijdens deze test heb ik de datum picker getest samen met de tijd. Hieruit vroeg
 
 ## Reflectie
 
+Ik weet nu dat niet wil nadenken, alles makkelijk uitgewerkt en ready te gebruiken, Hierbij moet ik beter werken met defaults en overzichten. 
+Verder werken de pijlen heel goed en ben ik blij mee, hij gaf wat kleine tips dus de basis staat nu goed.
+
 ## Plannen
+
+* Autofill
+* Datum picker tweake
+* Add nonsence
 
 ## Ontwerp 2
 
