@@ -1,4 +1,7 @@
 ## Week 2
+Tijdens deze test heb ik de datum picker getest samen met de tijd. Hieruit vroeg ik mij af of de 30 minuten en uur pijlen handig voor hem zijn. Dit heb ik gedaan doormiddel van mijn prototype kort uit te leggen en hem gewoon hard op te laten denken. 
+
+## Bevindingen
 * Niet alleen in datum maar ook in dag
 * Huidige tijd heeft geen zin, default 1 uur naar voren
 * Alleen de grote stationen 
